@@ -7,12 +7,13 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a logical and ba
 ## ✨ Features
 
 * **Cane Fibers Extraction**
-  * Combine *Sugar Cane* with *Shears* in a crafting grid to shred it into **Cane Fibers**.
+  * Combine *Sugar Cane* with any *Shears* (vanilla or modded) in a crafting grid to shred it into **Cane Fibers** x4.
+  * The shears remain in the grid and take 1 durability damage per craft.
 * **Tar Clump Extraction**
   * Smelt *Coal* (or *Charcoal*) in a *Furnace*, *Blast Furnace*, or *Smoker* to extract a **Tar Clump**.
 * **Feather Blank**
-  * Assemble a **Feather Blank** by combining *Sugar Cane*, **Cane Fibers**, and a **Tar Clump**.
-* **Curing & Smelting** to **Vanilla Feather**
+  * Assemble a **Feather Blank** by combining **Cane Fibers** and a **Tar Clump**.
+* **Curing & Smelting** to vanilla **Feather**
   * Process a **Feather Blank** in a *Furnace*, *Blast Furnace*, *Smoker*, or over a *Campfire* to produce a standard vanilla *Feather*.
 
 ---
